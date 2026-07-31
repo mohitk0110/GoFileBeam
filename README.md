@@ -180,7 +180,3 @@ docker run -d -p 8080:8080 -v $(pwd)/data:/uploads gofilebeam
 - [**QUICKSTART.md**](docs/QUICKSTART.md) - Get up and running quickly.
 - [**SECURITY.md**](docs/SECURITY.md) - Deep dive into our security architecture.
 - [**ARCHITECTURE_DIAGRAM.md**](ARCHITECTURE_DIAGRAM.md) - Visual representation of the system flow.
-
-## 📄 License
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
